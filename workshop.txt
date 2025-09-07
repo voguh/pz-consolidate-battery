@@ -1,5 +1,5 @@
 version=1
-id=
+id=3564173691
 title=[B41] Consolidate Battery
 description=This mod adds crafting recipes to consolidate batteries.
 description=
