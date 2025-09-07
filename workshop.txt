@@ -1,0 +1,14 @@
+version=1
+id=
+title=[B41] Consolidate Battery
+description=This mod adds crafting recipes to consolidate batteries.
+description=
+description=
+description=
+description=[quote]
+description=This item is not authorized for posting on Steam, except under the Steam account named Voguh.
+description=[/quote]
+description=
+description=[url=https://github.com/voguh/pz-consolidate-battery][img]https://raw.githubusercontent.com/voguh/pz-consolidate-battery/refs/heads/main/docs/workshop_footer.png[/img][/url]
+tags=Build 41;Items
+visibility=public
